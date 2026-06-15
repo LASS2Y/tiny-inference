@@ -1,0 +1,18 @@
+# Exécutables (sans extension sous Linux/macOS, ou .exe sous Windows)
+tiny_inference
+*.exe
+*.out
+
+# Fichiers objets et bibliothèques compilées
+*.o
+*.a
+*.so
+*.dll
+
+# Dossiers de build (si tu utilises CMake plus tard)
+build/
+.cmake/
+
+# Fichiers temporaires d'éditeurs
+.DS_Store
+.vscode/
